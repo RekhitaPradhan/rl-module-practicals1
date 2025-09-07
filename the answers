@@ -1,0 +1,16 @@
+1/Summary of Tasks
+In this practical, I explored reinforcement learning concepts through simple exercises.  
+I followed the walkthrough to understand how agents interact with environments.  
+ Exercise 1: I studied the CartPole environment and described its action and observation spaces.  
+ Exercise 2: I built a loop to run a random agent for many episodes, collected total rewards, and calculated the average reward.  
+ I also captured a screenshot of the results for evidence.
+2/40/100=0.40
+Overall, the tasks were not very hard, but there were still a few moments that needed extra attention:  
+Understanding the meaning of each value   
+Making sure the loop for running many episodes was structured correctly.  
+ Installing and setting up the Gymnasium library for the first time.
+3/Key Takeaways
+- This practical was **interesting** because it showed how agents interact with environments step by step.  
+- Reinforcement learning can look complex, but breaking it down into actions, observations, and rewards makes it easier.  
+- I learned that random agents usually perform poorly, which highlights the need for learning strategies.  
+- GitHub is a helpful way to organize both code and reflections.  
